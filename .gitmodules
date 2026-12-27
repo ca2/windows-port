@@ -30,3 +30,7 @@
 	path = multimedia
 	url = git@github.com:cpp-port/port-multimedia
 	branch = main
+[submodule "imaging"]
+	path = imaging
+	url = ../../cpp-port/port-imaging
+	branch = main
